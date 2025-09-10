@@ -1,0 +1,9 @@
+#wrap {  display: flex; justify-content: center; }
+.inner { display: grid; gap: 15px; padding: 10px; border: 1px solid #3366ff; width: 500px; border-radius: 5px; }/* gap만 쓰고싶을때 display:grid 적어야한다. */
+h1 { color: #fff; text-align: center; background: linear-gradient(to right,#3566ff,#9866ff); font-size: 25px; padding: 10px 0; border-radius: 5px; }
+.add { display: grid; grid-template-columns: auto 50px; gap: 10px; }
+.add input { font-size: 18px; border: 1px solid #ccc; padding: 10px; border-radius: 5px; }
+.add button { font-size: 0; border: 0; cursor: pointer; border-radius: 5px; background: #6666ff url(./assets/plus.svg) no-repeat center; }
+
+.list .item { padding: 15px; border-top: 1px solid #ccc; background: #eee; display: grid; grid-template-columns: auto 30px; gap: 10px; }
+.list .item button {font-size: 0; border: 0; cursor: pointer; background: url(./assets/del.svg)no-repeat center; }
